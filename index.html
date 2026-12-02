@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo das Séries | Nathalie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>🎬 Mundo das Séries</h1>
+        <p>Bem-vindos ao meu blog!</p> <span>Por Nathalie ❤️</span>
+        <nav> <a href="#inicio">Início</a> <a href="#series">Séries</a> <a href="#favoritas">Favoritas</a> <a
+                href="#contato">Contato</a> </nav>
+    </header>
+    <section class="inicio" id="inicio">
+        <h2>Seu universo de séries começa aqui!</h2>
+        <p> Aqui você encontra dicas, curiosidades e opiniões sobre as séries mais incríveis do momento. </p>
+    </section>
+    <section id="series">
+        <h2 class="titulo">✨ Séries em Destaque</h2>
+        <div class="container">
+            <divc lass="card"> <img src="https://image.tmdb.org/t/p/w500/9PFonBhy4cQy7Jz20NpMygczOkv.jpg">
+                <h3>Wandinha</h3>
+                <p>Uma jovem inteligente e misteriosa investiga acontecimentos estranhos em sua escola.</p>
+                <span>Fantasia | Mistério</span> <button onclick="curtir(this)">❤️ Curtir <b>0</b></button>
+        </div>
+        <div class="card"> <img src="https://image.tmdb.org/t/p/w500/7j2v6z0mJ5Q5K7x8Y5z5g0g5.jpg">
+            <h3>Bridgerton</h3>
+            <p>Romances,segredos e intrigas na alta sociedade londrina.</p> <span>Romance | Drama</span> <button
+                onclick="curtir(this)">❤️ Curtir <b>0</b></button>
+        </div>
+        <div class="card"> <img src="https://image.tmdb.org/t/p/w500/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg">
+            <h3>La Casa de Papel</h3>
+            <p>Um grupo de assaltantes realiza planos surpreendentes e cheios de emoção.</p> <span>Ação |
+                Suspense</span> <button onclick="curtir(this)">❤️
+                iob>0</b></button>
+        </div>
+        <div class="card"> <img src="https://image.tmdb.org/t/p/w500/8Wte6b7X9X9X9X9X9X9X9X9X9X9.jpg">
+            <h3>The Vampire Diaries</h3>
+            <p>Uma história de amor, vampiros e mistérios em uma cidade pequena.</p> <span>Fantasia | Romance</span>
+            <button onclick="curtir(this)">❤️ Curtir <b>0</b></button>
+        </div>
+        <div class="card"> <img src="https://image.tmdb.org/t/p/w500/1QdXdRYfktUSONkl1oD5gc6Be0s.jpg">
+            <h3>Round 6</h3>
+            <p>Pessoas enfrentam jogos perigosos em busca de um prêmio milionário.</p>
+            span>Drama | Suspense</span> <button onclick="curtir(this)">❤️ Curtir <b>0</b></button>
+        </div>
+        </div>
+    </section>
+    <section id="favoritas" class="favoritas">
+        <h2>💜 Minhas Séries Favoritas</h2>
+        <p> Amo séries que conseguem prender nossa atenção, despertar emoções e fazer a gente querer assistir só mais um
+            episódio! </p>
+    </section>
+    <section class="comentarios">
+        <h2>💬 Deixe seu comentário</h2> <input type="text" id="nome" placeholder="Seu nome"> <textarea id="comentario"
+            placeholder="O que você achou do blog?"></textarea> <button onclick="adicionarComentario()">Enviar
+            comentário</button>
+        <div id="lista-comentarios"></div>
+    </section>
+    <footer id="contato">
+        <h3>Mundo das Séries 🎬</h3>
+        <p>Feito com carinho por Nathalie ❤️</p>
+        <p>©️ 2026 - Todos os direitos reservados.</p>
